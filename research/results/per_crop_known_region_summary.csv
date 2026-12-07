@@ -1,0 +1,13 @@
+setting,model,macro_recall@5,crops_below_20%
+annual_A,Popularity prior — state,0.5279494317996924,4
+annual_A,Range envelopes + state prior,0.5510338357731439,4
+annual_A,Calibrated profiles + state prior (deployed),0.5875078415682938,4
+annual_B,Popularity prior — state,0.5953452701356174,2
+annual_B,Range envelopes + state prior,0.6002050577264038,2
+annual_B,Calibrated profiles + state prior (deployed),0.6482075046832088,1
+season_A,Popularity prior — state,0.6791144913313732,4
+season_A,Range envelopes + state prior,0.6966243699748633,4
+season_A,Calibrated profiles + state prior (deployed),0.7488880129612265,2
+season_B,Popularity prior — state,0.7204146534788218,2
+season_B,Range envelopes + state prior,0.7321757174363454,2
+season_B,Calibrated profiles + state prior (deployed),0.7939461420034005,1

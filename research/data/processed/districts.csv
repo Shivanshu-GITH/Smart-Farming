@@ -1,0 +1,741 @@
+state,district,district_code,bbox_state,bbox_district,match,lat,lon
+Andhra Pradesh,Ananthapuramu,502,Andhra Pradesh,Anantapur,fuzzy,15.16115,77.39150000000001
+Andhra Pradesh,Chittoor,503,Andhra Pradesh,Chittoor,exact,13.202950000000001,78.99715
+Andhra Pradesh,East Godavari,505,Andhra Pradesh,East Godavari,exact,16.9961,81.6851
+Andhra Pradesh,Guntur,506,Andhra Pradesh,Guntur,exact,16.28535,80.46355
+Andhra Pradesh,Krishna,510,Andhra Pradesh,Krishna,exact,16.23805,81.10335
+Andhra Pradesh,Kurnool,511,Andhra Pradesh,Kurnool,exact,15.54795,77.62389999999999
+Andhra Pradesh,Prakasam,517,Andhra Pradesh,Prakasam,exact,15.5642,79.7929
+Andhra Pradesh,Sri Potti Sriramulu Nellore,515,Andhra Pradesh,Sri Potti Sriramulu Nellore,exact,14.55745,79.638
+Andhra Pradesh,Srikakulam,519,Andhra Pradesh,Srikakulam,exact,18.6224,84.17580000000001
+Assam,Marigaon,296,Assam,Morigaon,fuzzy,26.25405,92.36045
+Andhra Pradesh,Visakhapatnam,520,Andhra Pradesh,Visakhapatnam,exact,17.805500000000002,83.3174
+Andhra Pradesh,Vizianagaram,521,Andhra Pradesh,Vizianagaram,exact,18.276,83.42125
+Andhra Pradesh,West Godavari,523,Andhra Pradesh,West Godavari,exact,16.643,81.5933
+Andhra Pradesh,Y.S.R. Kadapa,504,Andhra Pradesh,YSR Kadapa,normalised,14.53975,78.6254
+Arunachal Pradesh,Changlang,229,Arunachal Pradesh,Changlang,exact,27.269849999999998,96.39605
+Arunachal Pradesh,Dibang Valley,230,Arunachal Pradesh,Dibang Valley,exact,28.8286,95.94475
+Arunachal Pradesh,East Kameng,231,Arunachal Pradesh,East Kameng,exact,27.5573,92.91405
+Arunachal Pradesh,East Siang,232,Arunachal Pradesh,East Siang,exact,28.0716,95.32005000000001
+Arunachal Pradesh,Lohit,234,Arunachal Pradesh,Lohit,exact,28.0333,96.23455
+Arunachal Pradesh,Lower Subansiri,236,Arunachal Pradesh,Lower Subansiri,exact,27.607149999999997,93.86340000000001
+Arunachal Pradesh,Papum Pare,237,Arunachal Pradesh,Papum Pare,exact,27.28685,93.7166
+Arunachal Pradesh,Tawang,238,Arunachal Pradesh,Tawang,exact,27.6738,92.00915
+Arunachal Pradesh,Tirap,239,Arunachal Pradesh,Tirap,exact,27.0322,95.52635000000001
+Arunachal Pradesh,Upper Siang,240,Arunachal Pradesh,Upper Siang,exact,28.730600000000003,94.84195
+Arunachal Pradesh,Upper Subansiri,241,Arunachal Pradesh,Upper Subansiri,exact,28.25825,93.83075
+Arunachal Pradesh,West Kameng,242,Arunachal Pradesh,West Kameng,exact,27.29155,92.42734999999999
+Arunachal Pradesh,West Siang,243,Arunachal Pradesh,West Siang,exact,28.1982,94.65299999999999
+Assam,Barpeta,280,Assam,Barpeta,exact,26.3456,90.96594999999999
+Assam,Bongaigaon,281,Assam,Bongaigaon,exact,26.34865,90.62535
+Assam,Cachar,282,Assam,Cachar,exact,24.75835,92.8401
+Assam,Darrang,283,Assam,Darrang,exact,26.4343,92.06205
+Assam,Dhemaji,284,Assam,Dhemaji,exact,27.5947,94.86314999999999
+Bihar,Araria,188,Bihar,Araria,exact,26.265,87.37209999999999
+Assam,Dhubri,285,Assam,Dhubri,exact,26.132350000000002,90.0909
+Assam,Dibrugarh,286,Assam,Dibrugarh,exact,27.40095,95.02435
+Assam,Dima Hasao,299,Assam,Dima Hasao,exact,25.4,92.997
+Assam,Goalpara,287,Assam,Goalpara,exact,26.0493,90.60579999999999
+Assam,Golaghat,288,Assam,Golaghat,exact,26.3694,93.7325
+Assam,Hailakandi,289,Assam,Hailakandi,exact,24.508049999999997,92.59934999999999
+Bihar,Banka,190,Bihar,Banka,exact,24.833150000000003,86.83125000000001
+Assam,Jorhat,290,Assam,Jorhat,exact,26.64985,94.28739999999999
+Assam,Kamrup,291,Assam,Kamrup,exact,26.14645,91.3798
+Assam,Karbi Anglong,292,Assam,Karbi Anglong,exact,26.0713,93.34535
+Assam,Kokrajhar,294,Assam,Kokrajhar,exact,26.4909,90.13305
+Assam,Lakhimpur,295,Assam,Lakhimpur,exact,27.17705,94.1627
+Assam,Nagaon,297,Assam,Nagaon,exact,26.331249999999997,92.8577
+Assam,Nalbari,298,Assam,Nalbari,exact,26.3538,91.3997
+Assam,Sivasagar,300,Assam,Sivasagar,exact,26.99405,94.67045
+Bihar,Bhojpur,193,Bihar,Bhojpur,exact,25.450000000000003,84.5623
+Assam,Sonitpur,301,Assam,Sonitpur,exact,26.7678,92.73465
+Assam,Sribhumi,293,Assam,Karimganj,alias,24.5828,92.4003
+Assam,Tinsukia,302,Assam,Tinsukia,exact,27.59715,95.6148
+Bihar,Gaya,196,Bihar,Gaya,exact,24.67935,84.84505
+Bihar,Aurangabad,189,Bihar,Aurangabad,exact,24.8029,84.37715
+Bihar,Begusarai,191,Bihar,Begusarai,exact,25.51255,86.1241
+Bihar,Bhagalpur,192,Bihar,Bhagalpur,exact,25.28645,87.0951
+Bihar,Buxar,194,Bihar,Buxar,exact,25.5045,84.08295000000001
+Bihar,Darbhanga,195,Bihar,Darbhanga,exact,26.083,86.0464
+Bihar,Gopalganj,197,Bihar,Gopalganj,exact,26.4213,84.4067
+Bihar,Jehanabad,199,Bihar,Jehanabad,exact,25.152949999999997,85.02065
+Bihar,Jamui,198,Bihar,Jamui,exact,24.756,86.2202
+Bihar,Kaimur (Bhabua),200,Bihar,Kaimur,normalised,24.975299999999997,83.61045
+Bihar,Katihar,201,Bihar,Katihar,exact,25.55855,87.63839999999999
+Bihar,Munger,207,Bihar,Munger,exact,25.2203,86.49915
+Bihar,Khagaria,202,Bihar,Khagaria,exact,25.493000000000002,86.568
+Bihar,Kishanganj,203,Bihar,Kishanganj,exact,26.24455,87.95240000000001
+Bihar,Lakhisarai,204,Bihar,Lakhisarai,exact,25.15425,86.14595
+Bihar,Madhepura,205,Bihar,Madhepura,exact,25.780549999999998,86.8711
+Bihar,Madhubani,206,Bihar,Madhubani,exact,26.35025,86.2384
+Bihar,Muzaffarpur,208,Bihar,Muzaffarpur,exact,26.148400000000002,85.31305
+Bihar,Patna,212,Bihar,Patna,exact,25.4681,85.3779
+Bihar,Nalanda,209,Bihar,Nalanda,exact,25.21145,85.52965
+Bihar,Nawada,210,Bihar,Nawada,exact,24.8173,85.6609
+Bihar,Pashchim Champaran,211,Bihar,West Champaran,alias,27.0519,84.2989
+Bihar,Purbi Champaran,213,Bihar,East Champaran,alias,26.639249999999997,84.89025000000001
+Bihar,Purnia,214,Bihar,Purnia,exact,25.77585,87.4312
+Bihar,Rohtas,215,Bihar,Rohtas,exact,24.9393,83.9799
+Bihar,Saharsa,216,Bihar,Saharsa,exact,25.8329,86.5937
+Bihar,Samastipur,217,Bihar,Samastipur,exact,25.7748,85.95985
+Bihar,Saran,218,Bihar,Saran,exact,25.92165,84.80115
+Bihar,Sheikhpura,219,Bihar,Sheikhpura,exact,25.1252,85.8102
+Bihar,Sheohar,220,Bihar,Sheohar,exact,26.493299999999998,85.2906
+Bihar,Sitamarhi,221,Bihar,Sitamarhi,exact,26.5716,85.53120000000001
+Bihar,Siwan,222,Bihar,Siwan,exact,26.131149999999998,84.3937
+Bihar,Supaul,223,Bihar,Supaul,exact,26.27685,86.76255
+Bihar,Vaishali,224,Bihar,Vaishali,exact,25.74935,85.3562
+Chhattisgarh,Bastar,374,Chhattisgarh,Bastar,exact,19.0681,81.79625
+Chhattisgarh,Bilaspur,375,Chhattisgarh,Bilaspur,exact,22.16415,82.10220000000001
+Chhattisgarh,Durg,378,Chhattisgarh,Durg,exact,21.19715,81.38665
+Chhattisgarh,Raipur,387,Chhattisgarh,Raipur,exact,21.283,81.86435
+Chhattisgarh,Rajnandgaon,388,Chhattisgarh,Rajnandgaon,exact,21.068150000000003,80.8202
+Chhattisgarh,Surguja,389,Chhattisgarh,Surguja,exact,22.946550000000002,83.223
+Goa,North Goa,551,Goa,North Goa,exact,15.60445,73.979
+Goa,South Goa,552,Goa,South Goa,exact,15.3377,73.93275
+Gujarat,Ahmedabad,438,Gujarat,Ahmedabad,exact,22.74565,72.3413
+Gujarat,Amreli,439,Gujarat,Amreli,exact,21.41785,71.20824999999999
+Gujarat,Banas Kantha,441,Gujarat,Banaskantha,normalised,24.26935,72.34145
+Gujarat,Bharuch,442,Gujarat,Bharuch,exact,21.8358,73.00395
+Gujarat,Jamnagar,447,Gujarat,Jamnagar,exact,22.33,70.1942
+Gujarat,Bhavnagar,443,Gujarat,Bhavnagar,exact,21.5658,71.91895
+Gujarat,Dangs,444,Gujarat,Dang,fuzzy,20.82335,73.70474999999999
+Gujarat,Mahesana,451,Gujarat,Mehsana,fuzzy,23.60135,72.38995
+Gujarat,Gandhinagar,446,Gujarat,Gandhinagar,exact,23.281950000000002,72.6828
+Gujarat,Junagadh,448,Gujarat,Junagadh,exact,21.3365,70.44605
+Gujarat,Valsad,462,Gujarat,Valsad,exact,20.432049999999997,73.11580000000001
+Gujarat,Kachchh,449,Gujarat,Kutch,alias,23.70995,69.96885
+Gujarat,Kheda,450,Gujarat,Kheda,exact,22.85285,72.96209999999999
+Gujarat,Panch Mahals,454,Gujarat,Panchmahal,fuzzy,22.6978,73.6392
+Haryana,Ambala,58,Haryana,Ambala,exact,30.3146,76.8794
+Gujarat,Rajkot,457,Gujarat,Rajkot,exact,22.06955,70.76945
+Gujarat,Sabar Kantha,458,Gujarat,Sabarkantha,normalised,23.86875,73.0724
+Gujarat,Surat,459,Gujarat,Surat,exact,21.19245,73.14435
+Haryana,Karnal,67,Haryana,Karnal,exact,29.7255,76.86505
+Gujarat,Surendranagar,460,Gujarat,Surendranagar,exact,22.82515,71.58510000000001
+Gujarat,Vadodara,461,Gujarat,Vadodara,exact,22.318399999999997,73.21455
+Haryana,Bhiwani,59,Haryana,Bhiwani,exact,28.73225,75.91955
+Haryana,Faridabad,60,Haryana,Faridabad,exact,28.3585,77.3282
+Haryana,Fatehabad,61,Haryana,Fatehabad,exact,29.535600000000002,75.59215
+Haryana,Gurugram,62,Haryana,Gurugram,exact,28.5034,76.87225000000001
+Haryana,Hisar,63,Haryana,Hisar,exact,29.239449999999998,75.82305
+Haryana,Jhajjar,64,Haryana,Jhajjar,exact,28.596899999999998,76.6254
+Haryana,Jind,65,Haryana,Jind,exact,29.44995,76.34775
+Haryana,Kaithal,66,Haryana,Kaithal,exact,29.85385,76.44265
+Haryana,Kurukshetra,68,Haryana,Kurukshetra,exact,30.06075,76.77225
+Haryana,Mahendragarh,69,Haryana,Mahendragarh,exact,28.132849999999998,76.13185
+Haryana,Panchkula,70,Haryana,Panchkula,exact,30.68965,76.9759
+Haryana,Panipat,71,Haryana,Panipat,exact,29.3479,76.89685
+Haryana,Rewari,72,Haryana,Rewari,exact,28.21785,76.56965
+Haryana,Rohtak,73,Haryana,Rohtak,exact,28.89015,76.54055
+Haryana,Sirsa,74,Haryana,Sirsa,exact,29.60795,74.8887
+Haryana,Sonipat,75,Haryana,Sonipat,exact,29.04135,76.8546
+Haryana,Yamunanagar,76,Haryana,Yamunanagar,exact,30.21595,77.3337
+Jammu And Kashmir,Anantnag,1,Jammu and Kashmir,Anantnag,exact,33.80915,75.31145000000001
+Jammu And Kashmir,Baramulla,3,Jammu and Kashmir,Baramulla,exact,34.17725,74.2988
+Jammu And Kashmir,Budgam,2,Jammu and Kashmir,Budgam,exact,33.90985,74.65875
+Jammu And Kashmir,Doda,4,Jammu and Kashmir,Doda,exact,33.1333,75.77969999999999
+Jammu And Kashmir,Jammu,5,Jammu and Kashmir,Jammu,exact,32.76805,74.7385
+Jammu And Kashmir,Kathua,7,Jammu and Kashmir,Kathua,exact,32.58265,75.56354999999999
+Jammu And Kashmir,Kupwara,8,Jammu and Kashmir,Kupwara,exact,34.514,74.17695
+Jammu And Kashmir,Poonch,10,Jammu and Kashmir,Poonch,exact,33.703050000000005,74.26795000000001
+Jammu And Kashmir,Pulwama,11,Jammu and Kashmir,Pulwama,exact,33.9497,74.97355
+Jammu And Kashmir,Rajouri,12,Jammu and Kashmir,Rajouri,exact,33.26635,74.3461
+Jammu And Kashmir,Srinagar,13,Jammu and Kashmir,Srinagar,exact,34.117999999999995,74.90695
+Jammu And Kashmir,Udhampur,14,Jammu and Kashmir,Udhampur,exact,32.9118,75.3337
+Jharkhand,Bokaro,322,Jharkhand,Bokaro,exact,23.6987,86.0318
+Jharkhand,Chatra,323,Jharkhand,Chatra,exact,24.10605,84.9125
+Jharkhand,Garhwa,328,Jharkhand,Garhwa,exact,24.053449999999998,83.69395
+Jharkhand,Deoghar,324,Jharkhand,Deoghar,exact,24.32865,86.76035
+Jharkhand,Dhanbad,325,Jharkhand,Dhanbad,exact,23.845149999999997,86.46945
+Jharkhand,Dumka,326,Jharkhand,Dumka,exact,24.3172,87.29475
+Jharkhand,East Singhbum,327,Jharkhand,East Singhbhum,fuzzy,22.6137,86.47705
+Jharkhand,Giridih,329,Jharkhand,Giridih,exact,24.331899999999997,86.1209
+Jharkhand,Godda,330,Jharkhand,Godda,exact,24.864600000000003,87.29495
+Jharkhand,Gumla,331,Jharkhand,Gumla,exact,23.15905,84.52315
+Jharkhand,Hazaribagh,332,Jharkhand,Hazaribagh,exact,24.08715,85.47545
+Jharkhand,Koderma,334,Jharkhand,Koderma,exact,24.4932,85.55449999999999
+Karnataka,Kolar,542,Karnataka,Kolar,exact,13.18045,78.21355
+Jharkhand,Lohardaga,336,Jharkhand,Lohardaga,exact,23.47735,84.66575
+Jharkhand,Pakur,337,Jharkhand,Pakur,exact,24.5332,87.65055
+Jharkhand,Palamu,338,Jharkhand,Palamu,exact,24.21965,84.19985
+Jharkhand,Ranchi,339,Jharkhand,Ranchi,exact,23.30045,85.38409999999999
+Jharkhand,Sahebganj,340,Jharkhand,Sahibganj,fuzzy,25.0323,87.70785000000001
+Karnataka,Mysuru,545,Karnataka,Mysuru,exact,12.19685,76.5215
+Jharkhand,West Singhbhum,343,Jharkhand,West Singhbhum,exact,22.42815,85.51515
+Karnataka,Ballari,528,Karnataka,Ballari,exact,15.34805,76.7652
+Karnataka,Belagavi,527,Karnataka,Belagavi,exact,16.1578,74.77325
+Karnataka,Bengaluru Rural,526,Karnataka,Bengaluru Rural,exact,13.2471,77.4909
+Karnataka,Bengaluru Urban,525,Karnataka,Bengaluru Urban,exact,12.9466,77.58125000000001
+Karnataka,Bidar,529,Karnataka,Bidar,exact,18.0298,77.1729
+Karnataka,Chikkamagaluru,532,Karnataka,Chikkamagaluru,exact,13.4061,75.72120000000001
+Karnataka,Chitradurga,533,Karnataka,Chitradurga,exact,14.305250000000001,76.52515
+Karnataka,Dakshina Kannada,534,Karnataka,Dakshina Kannada,exact,12.82265,75.22335
+Karnataka,Dharwad,536,Karnataka,Dharwad,exact,15.370650000000001,75.14075
+Karnataka,Hassan,539,Karnataka,Hassan,exact,13.030149999999999,76.09415
+Karnataka,Kalaburagi,538,Karnataka,Kalaburagi,exact,17.24075,76.87875
+Karnataka,Kodagu,541,Karnataka,Kodagu,exact,12.3827,75.77735
+Karnataka,Mandya,544,Karnataka,Mandya,exact,12.636600000000001,76.8317
+Karnataka,Raichur,546,Karnataka,Raichur,exact,16.0547,76.9159
+Karnataka,Shivamogga,547,Karnataka,Shivamogga,exact,14.0556,75.25200000000001
+Karnataka,Tumakuru,548,Karnataka,Tumakuru,exact,13.543949999999999,76.9316
+Karnataka,Uttara Kannada,550,Karnataka,Uttara Kannada,exact,14.7254,74.57865000000001
+Karnataka,Vijayapura,530,Karnataka,Vijayapura,exact,16.8143,75.9024
+Kerala,Alappuzha,554,Kerala,Alappuzha,exact,9.50055,76.4853
+Kerala,Ernakulam,555,Kerala,Ernakulam,exact,10.038450000000001,76.5412
+Kerala,Idukki,556,Kerala,Idukki,exact,9.8154,77.02015
+Kerala,Kannur,557,Kerala,Kannur,exact,11.9865,75.5528
+Kerala,Kasaragod,558,Kerala,Kasaragod,exact,12.4222,75.1482
+Kerala,Kollam,559,Kerala,Kollam,exact,8.96745,76.86475
+Kerala,Kottayam,560,Kerala,Kottayam,exact,9.6288,76.6751
+Kerala,Kozhikode,561,Kerala,Kozhikode,exact,11.46565,75.84115
+Kerala,Malappuram,562,Kerala,Malappuram,exact,11.1067,76.1878
+Kerala,Palakkad,563,Kerala,Palakkad,exact,10.787299999999998,76.4672
+Kerala,Pathanamthitta,564,Kerala,Pathanamthitta,exact,9.278300000000002,76.87819999999999
+Kerala,Thiruvananthapuram,565,Kerala,Thiruvananthapuram,exact,8.57775,76.97710000000001
+Maharashtra,Pune,490,Maharashtra,Pune,exact,18.6449,74.2432
+Kerala,Thrissur,566,Kerala,Thrissur,exact,10.4786,76.4294
+Kerala,Wayanad,567,Kerala,Wayanad,exact,11.71505,76.1083
+Ladakh,Kargil,6,Ladakh,Kargil,exact,33.80275,76.43395
+Ladakh,Leh Ladakh,9,Ladakh,Leh,alias,34.0043,77.94
+Madhya Pradesh,Balaghat,392,Madhya Pradesh,Balaghat,exact,21.8612,80.27924999999999
+Madhya Pradesh,Betul,394,Madhya Pradesh,Betul,exact,21.87975,77.76769999999999
+Madhya Pradesh,Bhind,395,Madhya Pradesh,Bhind,exact,26.3518,78.67465
+Madhya Pradesh,Bhopal,396,Madhya Pradesh,Bhopal,exact,23.48395,77.4071
+Madhya Pradesh,Chhatarpur,398,Madhya Pradesh,Chhatarpur,exact,24.76035,79.70875000000001
+Madhya Pradesh,Chhindwara,399,Madhya Pradesh,Chhindwara,exact,22.207250000000002,78.82575
+Madhya Pradesh,Damoh,400,Madhya Pradesh,Damoh,exact,23.798099999999998,79.50525
+Madhya Pradesh,Datia,401,Madhya Pradesh,Datia,exact,25.6717,78.5546
+Madhya Pradesh,Dewas,402,Madhya Pradesh,Dewas,exact,22.80575,76.51480000000001
+Madhya Pradesh,Dhar,403,Madhya Pradesh,Dhar,exact,22.57875,75.09245000000001
+Madhya Pradesh,Guna,406,Madhya Pradesh,Guna,exact,24.5002,77.2678
+Madhya Pradesh,Gwalior,407,Madhya Pradesh,Gwalior,exact,26.0285,78.15979999999999
+Madhya Pradesh,Indore,410,Madhya Pradesh,Indore,exact,22.71065,75.8352
+Madhya Pradesh,Jabalpur,411,Madhya Pradesh,Jabalpur,exact,23.223300000000002,79.9657
+Madhya Pradesh,Jhabua,412,Madhya Pradesh,Jhabua,exact,22.887,74.66745
+Madhya Pradesh,Khandwa (East Nimar),405,Madhya Pradesh,Khandwa,normalised,21.97695,76.61675
+Madhya Pradesh,Khargone (West Nimar),414,Madhya Pradesh,Khargone,normalised,21.9544,75.7211
+Madhya Pradesh,Mandla,415,Madhya Pradesh,Mandla,exact,22.6873,80.57445000000001
+Madhya Pradesh,Mandsaur,416,Madhya Pradesh,Mandsaur,exact,24.2633,75.40164999999999
+Maharashtra,Ratnagiri,492,Maharashtra,Ratnagiri,exact,17.28275,73.4462
+Madhya Pradesh,Morena,417,Madhya Pradesh,Morena,exact,26.3848,77.8299
+Madhya Pradesh,Narmadapuram,409,Madhya Pradesh,Hoshangabad,alias,22.6503,77.7509
+Madhya Pradesh,Narsimhapur,418,Madhya Pradesh,Narsinghpur,fuzzy,22.93445,79.0432
+Madhya Pradesh,Panna,420,Madhya Pradesh,Panna,exact,24.473750000000003,80.20670000000001
+Madhya Pradesh,Raisen,421,Madhya Pradesh,Raisen,exact,23.2676,78.0778
+Madhya Pradesh,Rajgarh,422,Madhya Pradesh,Rajgarh,exact,23.8717,76.70795
+Madhya Pradesh,Ratlam,423,Madhya Pradesh,Ratlam,exact,23.50255,75.1022
+Madhya Pradesh,Rewa,424,Madhya Pradesh,Rewa,exact,24.7561,81.4921
+Madhya Pradesh,Sagar,425,Madhya Pradesh,Sagar,exact,23.808300000000003,78.706
+Madhya Pradesh,Satna,426,Madhya Pradesh,Satna,exact,24.69545,80.64150000000001
+Madhya Pradesh,Sehore,427,Madhya Pradesh,Sehore,exact,23.11495,77.23245
+Madhya Pradesh,Seoni,428,Madhya Pradesh,Seoni,exact,22.27495,79.74215000000001
+Madhya Pradesh,Shahdol,429,Madhya Pradesh,Shahdol,exact,23.65325,81.49175
+Madhya Pradesh,Shajapur,430,Madhya Pradesh,Shajapur,exact,23.41715,76.58515
+Madhya Pradesh,Shivpuri,432,Madhya Pradesh,Shivpuri,exact,25.37415,77.74029999999999
+Madhya Pradesh,Sidhi,433,Madhya Pradesh,Sidhi,exact,24.21145,81.8425
+Madhya Pradesh,Tikamgarh,434,Madhya Pradesh,Tikamgarh,exact,24.8553,78.9889
+Madhya Pradesh,Ujjain,435,Madhya Pradesh,Ujjain,exact,23.29355,75.69465
+Madhya Pradesh,Vidisha,437,Madhya Pradesh,Vidisha,exact,23.8463,77.78540000000001
+Maharashtra,Ahilyanagar,466,Maharashtra,Ahmednagar,alias,19.16245,74.5992
+Maharashtra,Akola,467,Maharashtra,Akola,exact,20.7617,77.15575000000001
+Maharashtra,Amravati,468,Maharashtra,Amravati,exact,21.1545,77.53565
+Maharashtra,Beed,470,Maharashtra,Beed,exact,18.99185,75.771
+Nagaland,Wokha,250,Nagaland,Wokha,exact,26.241500000000002,94.17054999999999
+Maharashtra,Bhandara,471,Maharashtra,Bhandara,exact,21.122700000000002,79.77485
+Maharashtra,Buldhana,472,Maharashtra,Buldhana,exact,20.5631,76.37475
+Maharashtra,Chandrapur,473,Maharashtra,Chandrapur,exact,20.0977,79.3957
+Maharashtra,Chhatrapati Sambhajinagar,469,Maharashtra,Aurangabad (Chhatrapati Sambhajinagar),alias,19.90035,75.3032
+Maharashtra,Dharashiv,488,Maharashtra,Osmanabad (Dharashiv),alias,18.32445,75.96535
+Maharashtra,Dhule,474,Maharashtra,Dhule,exact,21.13095,74.52865
+Maharashtra,Gadchiroli,475,Maharashtra,Gadchiroli,exact,19.7592,80.31865
+Maharashtra,Jalgaon,478,Maharashtra,Jalgaon,exact,20.842399999999998,75.5795
+Maharashtra,Jalna,479,Maharashtra,Jalna,exact,19.91885,76.06
+Maharashtra,Kolhapur,480,Maharashtra,Kolhapur,exact,16.4624,74.1937
+Maharashtra,Latur,481,Maharashtra,Latur,exact,18.3549,76.74885
+Odisha,Balangir,345,Odisha,Balangir,exact,20.60925,83.1813
+Maharashtra,Mumbai,482,Maharashtra,Mumbai City,alias,18.9724,72.84925000000001
+Maharashtra,Nagpur,484,Maharashtra,Nagpur,exact,21.15285,78.9528
+Maharashtra,Nanded,485,Maharashtra,Nanded,exact,19.0942,77.648
+Maharashtra,Nashik,487,Maharashtra,Nashik,exact,20.2254,74.0917
+Maharashtra,Parbhani,489,Maharashtra,Parbhani,exact,19.2905,76.66329999999999
+Maharashtra,Raigad,491,Maharashtra,Raigad,exact,18.4928,73.23910000000001
+Maharashtra,Sangli,493,Maharashtra,Sangli,exact,17.17275,74.6849
+Maharashtra,Satara,494,Maharashtra,Satara,exact,17.6368,74.22014999999999
+Maharashtra,Sindhudurg,495,Maharashtra,Sindhudurg,exact,16.13565,73.75995
+Maharashtra,Solapur,496,Maharashtra,Solapur,exact,17.850099999999998,75.518
+Maharashtra,Thane,497,Maharashtra,Thane,exact,19.3649,73.277
+Maharashtra,Wardha,498,Maharashtra,Wardha,exact,20.82615,78.63725
+Maharashtra,Yavatmal,500,Maharashtra,Yavatmal,exact,20.0641,78.2159
+Manipur,Bishnupur,252,Manipur,Bishnupur,exact,24.526400000000002,93.80165
+Manipur,Chandel,253,Manipur,Chandel,exact,24.17015,93.9973
+Manipur,Churachandpur,254,Manipur,Churachandpur,exact,24.30945,93.6146
+Manipur,Imphal East,255,Manipur,Imphal East,exact,24.8327,94.01724999999999
+Manipur,Imphal West,256,Manipur,Imphal West,exact,24.7571,93.8614
+Manipur,Senapati,257,Manipur,Senapati,exact,25.39205,94.12515
+Manipur,Tamenglong,258,Manipur,Tamenglong,exact,25.064950000000003,93.5584
+Manipur,Thoubal,259,Manipur,Thoubal,exact,24.620449999999998,94.0144
+Manipur,Ukhrul,260,Manipur,Ukhrul,exact,25.31225,94.42855
+Meghalaya,East Garo Hills,273,Meghalaya,East Garo Hills,exact,25.61775,90.64920000000001
+Meghalaya,East Jaintia Hills,657,Meghalaya,East Jaintia Hills,exact,25.25155,92.48725
+Meghalaya,Ri Bhoi,276,Meghalaya,Ri-Bhoi,normalised,25.8762,91.81094999999999
+Meghalaya,East Khasi Hills,274,Meghalaya,East Khasi Hills,exact,25.4026,91.7552
+Meghalaya,South Garo Hills,277,Meghalaya,South Garo Hills,exact,25.3493,90.59795
+Meghalaya,West Garo Hills,278,Meghalaya,West Garo Hills,exact,25.60615,90.16380000000001
+Meghalaya,West Khasi Hills,279,Meghalaya,West Khasi Hills,exact,25.58305,91.11345
+Mizoram,Aizawl,261,Mizoram,Aizawl,exact,23.860799999999998,92.8324
+Mizoram,Champhai,262,Mizoram,Champhai,exact,23.544249999999998,93.22395
+Mizoram,Kolasib,263,Mizoram,Kolasib,exact,24.1906,92.71405
+Mizoram,Lunglei,265,Mizoram,Lunglei,exact,22.95195,92.64805000000001
+Nagaland,Kohima,245,Nagaland,Kohima,exact,25.71695,94.08885000000001
+Nagaland,Mokokchung,246,Nagaland,Mokokchung,exact,26.47965,94.52359999999999
+Nagaland,Mon,247,Nagaland,Mon,exact,26.66225,95.01105000000001
+Nagaland,Phek,248,Nagaland,Phek,exact,25.66995,94.386
+Nagaland,Tuensang,249,Nagaland,Tuensang,exact,26.234299999999998,94.75045
+Nagaland,Zunheboto,251,Nagaland,Zunheboto,exact,26.0124,94.46255
+Odisha,Angul,344,Odisha,Angul,exact,21.104149999999997,84.82735
+Odisha,Balasore,346,Odisha,Balasore,exact,21.48675,86.94185
+Odisha,Bargarh,347,Odisha,Bargarh,exact,21.2329,83.2733
+Odisha,Bhadrak,348,Odisha,Bhadrak,exact,20.98535,86.62299999999999
+Odisha,Boudh,349,Odisha,Boudh,exact,20.6404,84.18055000000001
+Odisha,Cuttack,350,Odisha,Cuttack,exact,20.37005,85.56434999999999
+Odisha,Deogarh,351,Odisha,Deogarh,exact,21.537100000000002,84.7301
+Odisha,Dhenkanal,352,Odisha,Dhenkanal,exact,20.83505,85.5727
+Odisha,Gajapati,353,Odisha,Gajapati,exact,19.1967,84.11735
+Odisha,Ganjam,354,Odisha,Ganjam,exact,19.6087,84.65764999999999
+Odisha,Jagatsinghapur,355,Odisha,Jagatsinghpur,fuzzy,20.251649999999998,86.17985
+Odisha,Jajpur,356,Odisha,Jajpur,exact,20.874650000000003,86.15335
+Odisha,Jharsuguda,357,Odisha,Jharsuguda,exact,21.80205,83.90425
+Odisha,Kalahandi,358,Odisha,Kalahandi,exact,19.82665,83.15745
+Odisha,Kandhamal,359,Odisha,Kandhamal,exact,20.13055,84.04105
+Odisha,Kendrapara,360,Odisha,Kendrapara,exact,20.5474,86.66990000000001
+Odisha,Keonjhar,361,Odisha,Kendujhar,fuzzy,21.589199999999998,85.7773
+Odisha,Khordha,362,Odisha,Khordha,exact,20.0537,85.50845000000001
+Odisha,Koraput,363,Odisha,Koraput,exact,18.72365,82.75219999999999
+Odisha,Malkangiri,364,Odisha,Malkangiri,exact,18.27465,81.90955
+Odisha,Mayurbhanj,365,Odisha,Mayurbhanj,exact,21.91555,86.4232
+Odisha,Nabarangpur,366,Odisha,Nabarangpur,exact,19.22885,82.56685
+Odisha,Nayagarh,367,Odisha,Nayagarh,exact,20.2387,84.9694
+Odisha,Nuapada,368,Odisha,Nuapada,exact,20.54155,82.5963
+Odisha,Puri,369,Odisha,Puri,exact,19.834699999999998,85.75385
+Odisha,Rayagada,370,Odisha,Rayagada,exact,19.442700000000002,83.45145
+Odisha,Sambalpur,371,Odisha,Sambalpur,exact,21.5557,84.28325
+Odisha,Sonepur,372,Odisha,Subarnapur,alias,20.8524,83.86215
+Odisha,Sundargarh,373,Odisha,Sundargarh,exact,22.0609,84.45625
+Punjab,Amritsar,27,Punjab,Amritsar,exact,31.7684,74.94545
+Punjab,Bathinda,28,Punjab,Bathinda,exact,30.17925,75.0034
+Punjab,Faridkot,29,Punjab,Faridkot,exact,30.60135,74.76145
+Punjab,Fatehgarh Sahib,30,Punjab,Fatehgarh Sahib,exact,30.66355,76.35485
+Punjab,Ferozepur,31,Punjab,Ferozepur,exact,30.90115,75.83015
+Punjab,Gurdaspur,32,Punjab,Gurdaspur,exact,31.9037,75.24475000000001
+Punjab,Hoshiarpur,33,Punjab,Hoshiarpur,exact,31.6092,75.91040000000001
+Punjab,Jalandhar,34,Punjab,Jalandhar,exact,31.292099999999998,75.5171
+Punjab,Kapurthala,35,Punjab,Kapurthala,exact,31.38565,75.4351
+Punjab,Ludhiana,36,Punjab,Ludhiana,exact,30.78935,75.83975000000001
+Punjab,Mansa,37,Punjab,Mansa,exact,29.876350000000002,75.4717
+Punjab,Moga,38,Punjab,Moga,exact,30.787950000000002,75.1618
+Punjab,Patiala,41,Punjab,Patiala,exact,30.2093,76.385
+Punjab,Rupnagar,42,Punjab,Rupnagar,exact,31.0914,76.5125
+Punjab,Sangrur,43,Punjab,Sangrur,exact,30.13575,75.8794
+Punjab,Shahid Bhagat Singh Nagar,40,Punjab,Shaheed Bhagat Singh Nagar,fuzzy,31.126800000000003,76.15334999999999
+Punjab,Sri Muktsar Sahib,39,Punjab,Sri Muktsar Sahib,exact,30.28655,74.533
+Rajasthan,Ajmer,86,Rajasthan,Ajmer,exact,26.3313,74.80225
+Rajasthan,Alwar,87,Rajasthan,Alwar,exact,27.4148,76.66205
+Rajasthan,Banswara,88,Rajasthan,Banswara,exact,23.4918,74.3643
+Rajasthan,Baran,89,Rajasthan,Baran,exact,24.9208,76.81254999999999
+Rajasthan,Barmer,90,Rajasthan,Barmer,exact,25.5815,71.0159
+Rajasthan,Bharatpur,91,Rajasthan,Bharatpur,exact,27.02445,77.3596
+Rajasthan,Bhilwara,92,Rajasthan,Bhilwara,exact,25.471,74.73665
+Rajasthan,Bikaner,93,Rajasthan,Bikaner,exact,28.1164,73.11565
+Rajasthan,Bundi,94,Rajasthan,Bundi,exact,25.4375,75.80815000000001
+Rajasthan,Chittorgarh,95,Rajasthan,Chittorgarh,exact,24.717,74.9602
+Rajasthan,Churu,96,Rajasthan,Churu,exact,28.20545,74.76535
+Rajasthan,Dausa,97,Rajasthan,Dausa,exact,26.804850000000002,76.61015
+Rajasthan,Dholpur,98,Rajasthan,Dholpur,exact,26.7011,77.89670000000001
+Rajasthan,Dungarpur,99,Rajasthan,Dungarpur,exact,23.671599999999998,73.8666
+Rajasthan,Ganganagar,100,Rajasthan,Sri Ganganagar,fuzzy,29.46155,73.4794
+Rajasthan,Hanumangarh,101,Rajasthan,Hanumangarh,exact,29.36575,74.67930000000001
+Rajasthan,Jaipur,102,Rajasthan,Jaipur,exact,26.9795,75.59875
+Rajasthan,Jaisalmer,103,Rajasthan,Jaisalmer,exact,27.0273,70.91104999999999
+Rajasthan,Jalore,104,Rajasthan,Jalore,exact,25.209049999999998,72.1395
+Rajasthan,Pali,111,Rajasthan,Pali,exact,25.4547,73.4135
+Rajasthan,Jhalawar,105,Rajasthan,Jhalawar,exact,24.31325,76.20335
+Rajasthan,Jhunjhunu,106,Rajasthan,Jhunjhunu,exact,28.079749999999997,75.56055
+Rajasthan,Jodhpur,107,Rajasthan,Jodhpur,exact,26.41105,72.94895
+Rajasthan,Karauli,108,Rajasthan,Karauli,exact,26.51615,76.9339
+Rajasthan,Kota,109,Rajasthan,Kota,exact,25.19495,76.0962
+Rajasthan,Nagaur,110,Rajasthan,Nagaur,exact,26.988,73.81035
+Rajasthan,Rajsamand,112,Rajasthan,Rajsamand,exact,25.36995,73.93285
+Sikkim,Gangtok,225,Sikkim,Gangtok,exact,27.32575,88.67949999999999
+Rajasthan,Sawai Madhopur,113,Rajasthan,Sawai Madhopur,exact,26.2288,76.48055
+Rajasthan,Sikar,114,Rajasthan,Sikar,exact,27.6625,75.38675
+Rajasthan,Sirohi,115,Rajasthan,Sirohi,exact,24.8114,72.70945
+Rajasthan,Tonk,116,Rajasthan,Tonk,exact,26.1224,75.71455
+Rajasthan,Udaipur,117,Rajasthan,Udaipur,exact,24.453699999999998,73.68335
+Sikkim,Gyalshing,228,Sikkim,Gyalshing,exact,27.41855,88.1942
+Sikkim,Mangan,226,Sikkim,Mangan,exact,27.749699999999997,88.5003
+Sikkim,Namchi,227,Sikkim,Namchi,exact,27.30325,88.40465
+Tamil Nadu,Coimbatore,569,Tamil Nadu,Coimbatore,exact,10.8128,76.9748
+Tamil Nadu,Cuddalore,570,Tamil Nadu,Cuddalore,exact,11.52815,79.3452
+Tamil Nadu,Dharmapuri,571,Tamil Nadu,Dharmapuri,exact,12.14505,78.21055000000001
+Tamil Nadu,Dindigul,572,Tamil Nadu,Dindigul,exact,10.426200000000001,77.80295
+Telangana,Khammam,509,Telangana,Khammam,exact,17.1729,80.3639
+Tamil Nadu,Erode,573,Tamil Nadu,Erode,exact,11.48865,77.3833
+Tamil Nadu,Kancheepuram,574,Tamil Nadu,Kanchipuram,fuzzy,12.793800000000001,79.83109999999999
+Tamil Nadu,Kanniyakumari,575,Tamil Nadu,Kanyakumari,fuzzy,8.25,77.25
+Tamil Nadu,Karur,576,Tamil Nadu,Karur,exact,10.822,78.168
+Tamil Nadu,Madurai,578,Tamil Nadu,Madurai,exact,9.9367,77.96860000000001
+Tamil Nadu,Nagapattinam,579,Tamil Nadu,Nagapattinam,exact,10.60265,79.6765
+Tamil Nadu,Namakkal,580,Tamil Nadu,Namakkal,exact,11.3052,78.0864
+Tamil Nadu,Perambalur,581,Tamil Nadu,Perambalur,exact,11.28975,78.90174999999999
+Tamil Nadu,Pudukkottai,582,Tamil Nadu,Pudukkottai,exact,10.29015,78.84655000000001
+Tamil Nadu,Ramanathapuram,583,Tamil Nadu,Ramanathapuram,exact,9.51735,78.838
+Tamil Nadu,Salem,584,Tamil Nadu,Salem,exact,11.6469,78.2447
+Tamil Nadu,Sivaganga,585,Tamil Nadu,Sivaganga,exact,9.86715,78.55045
+Tamil Nadu,Thanjavur,586,Tamil Nadu,Thanjavur,exact,10.65915,79.17415
+Tamil Nadu,The Nilgiris,587,Tamil Nadu,Nilgiris,fuzzy,11.44665,76.62385
+Tamil Nadu,Theni,588,Tamil Nadu,Theni,exact,9.8688,77.44765000000001
+Tamil Nadu,Thiruvallur,589,Tamil Nadu,Tiruvallur,fuzzy,13.1274,79.9109
+Tamil Nadu,Thiruvarur,590,Tamil Nadu,Tiruvarur,fuzzy,10.9369,79.4125
+Tamil Nadu,Thoothukkudi,594,Tamil Nadu,Thoothukudi,fuzzy,8.8458,78.0301
+Tamil Nadu,Tiruchirappalli,591,Tamil Nadu,Tiruchirappalli,exact,10.85115,78.58770000000001
+Tamil Nadu,Tirunelveli,592,Tamil Nadu,Tirunelveli,exact,8.54975,77.57405
+Tamil Nadu,Tiruvannamalai,593,Tamil Nadu,Tiruvannamalai,exact,12.428799999999999,79.19335
+Tamil Nadu,Vellore,595,Tamil Nadu,Vellore,exact,12.901800000000001,78.94815
+Tamil Nadu,Viluppuram,596,Tamil Nadu,Viluppuram,exact,12.116700000000002,79.58779999999999
+Tamil Nadu,Virudhunagar,597,Tamil Nadu,Virudhunagar,exact,9.4927,77.8853
+Telangana,Adilabad,501,Telangana,Adilabad,exact,19.54485,78.56825
+Telangana,Hyderabad,507,Telangana,Hyderabad,exact,17.3887,78.46915
+Telangana,Karimnagar,508,Telangana,Karimnagar,exact,18.407600000000002,79.26495
+Telangana,Mahabubnagar,512,Telangana,Mahabubnagar,exact,16.696399999999997,78.0232
+Telangana,Medak,513,Telangana,Medak,exact,17.93755,78.1919
+Telangana,Nalgonda,514,Telangana,Nalgonda,exact,16.85795,79.15865
+Telangana,Nizamabad,516,Telangana,Nizamabad,exact,18.724899999999998,78.18475000000001
+Telangana,Ranga Reddy,518,Telangana,Rangareddy,normalised,17.42335,78.37755
+Telangana,Warangal,522,Telangana,Warangal,exact,17.8676,79.7604
+Uttar Pradesh,Agra,118,Uttar Pradesh,Agra,exact,27.075499999999998,78.1258
+Uttar Pradesh,Aligarh,119,Uttar Pradesh,Aligarh,exact,27.87565,78.04165
+Uttar Pradesh,Ambedkar Nagar,121,Uttar Pradesh,Ambedkar Nagar,exact,26.40455,82.67609999999999
+Uttar Pradesh,Amroha,154,Uttar Pradesh,Amroha,exact,28.7956,78.3843
+Uttar Pradesh,Auraiya,122,Uttar Pradesh,Auraiya,exact,26.6558,79.481
+Uttar Pradesh,Ayodhya,140,Uttar Pradesh,Ayodhya,exact,26.63865,82.0102
+Uttar Pradesh,Azamgarh,123,Uttar Pradesh,Azamgarh,exact,26.02385,83.0666
+Uttar Pradesh,Baghpat,124,Uttar Pradesh,Baghpat,exact,29.03735,77.31795
+Uttar Pradesh,Bahraich,125,Uttar Pradesh,Bahraich,exact,27.734099999999998,81.5145
+Uttar Pradesh,Ballia,126,Uttar Pradesh,Ballia,exact,25.875,84.15525
+Uttar Pradesh,Balrampur,127,Uttar Pradesh,Balrampur,exact,27.4478,82.39320000000001
+Uttar Pradesh,Banda,128,Uttar Pradesh,Banda,exact,25.4438,80.57015000000001
+Uttar Pradesh,Bara Banki,129,Uttar Pradesh,Barabanki,normalised,26.942300000000003,81.34255
+Uttar Pradesh,Bareilly,130,Uttar Pradesh,Bareilly,exact,28.4583,79.38045
+Uttar Pradesh,Basti,131,Uttar Pradesh,Basti,exact,26.83865,82.60315
+Uttar Pradesh,Bhadohi,179,Uttar Pradesh,Bhadohi,exact,25.36275,82.68465
+Uttar Pradesh,Bijnor,132,Uttar Pradesh,Bijnor,exact,29.407049999999998,78.46435
+Uttar Pradesh,Budaun,133,Uttar Pradesh,Budaun,exact,28.1167,78.9833
+Uttar Pradesh,Bulandshahr,134,Uttar Pradesh,Bulandshahr,exact,28.3873,78.04955000000001
+Uttar Pradesh,Chandauli,135,Uttar Pradesh,Chandauli,exact,25.1259,83.28184999999999
+Uttar Pradesh,Chitrakoot,136,Uttar Pradesh,Chitrakoot,exact,25.2172,81.12315000000001
+Uttar Pradesh,Deoria,137,Uttar Pradesh,Deoria,exact,26.42435,83.83135
+Uttar Pradesh,Etah,138,Uttar Pradesh,Etah,exact,27.554949999999998,78.72555
+Uttar Pradesh,Etawah,139,Uttar Pradesh,Etawah,exact,26.7157,79.0455
+Uttar Pradesh,Farrukhabad,141,Uttar Pradesh,Farrukhabad,exact,27.43605,79.42869999999999
+Uttar Pradesh,Fatehpur,142,Uttar Pradesh,Fatehpur,exact,25.8348,80.7757
+Uttar Pradesh,Firozabad,143,Uttar Pradesh,Firozabad,exact,27.19425,78.5077
+Uttar Pradesh,Gautam Buddha Nagar,144,Uttar Pradesh,Gautam Buddha Nagar,exact,28.369,77.51535
+Uttar Pradesh,Ghaziabad,145,Uttar Pradesh,Ghaziabad,exact,28.775,77.45435
+Uttar Pradesh,Ghazipur,146,Uttar Pradesh,Ghazipur,exact,25.60325,83.5127
+Uttar Pradesh,Gonda,147,Uttar Pradesh,Gonda,exact,27.110349999999997,82.0644
+Uttar Pradesh,Gorakhpur,148,Uttar Pradesh,Gorakhpur,exact,26.66795,83.36940000000001
+Uttar Pradesh,Hamirpur,149,Uttar Pradesh,Hamirpur,exact,25.819650000000003,79.8534
+Uttar Pradesh,Hardoi,150,Uttar Pradesh,Hardoi,exact,27.3371,80.25559999999999
+Uttar Pradesh,Hathras,163,Uttar Pradesh,Hathras,exact,27.57245,78.20054999999999
+Uttar Pradesh,Jalaun,151,Uttar Pradesh,Jalaun,exact,26.104799999999997,79.44245000000001
+Uttar Pradesh,Jaunpur,152,Uttar Pradesh,Jaunpur,exact,25.796950000000002,82.6063
+Uttar Pradesh,Jhansi,153,Uttar Pradesh,Jhansi,exact,25.53,78.86025000000001
+Uttar Pradesh,Kannauj,155,Uttar Pradesh,Kannauj,exact,26.9988,79.67269999999999
+Uttar Pradesh,Kanpur Dehat,156,Uttar Pradesh,Kanpur Dehat,exact,26.458849999999998,79.8474
+Uttar Pradesh,Kanpur Nagar,157,Uttar Pradesh,Kanpur Nagar,exact,26.44095,80.24109999999999
+Uttar Pradesh,Kaushambi,158,Uttar Pradesh,Kaushambi,exact,25.5345,81.43005
+Uttar Pradesh,Kheri,159,Uttar Pradesh,Kheri,exact,28.1167,80.7167
+Uttar Pradesh,Kushinagar,160,Uttar Pradesh,Kushinagar,exact,26.92415,83.9722
+Uttar Pradesh,Lalitpur,161,Uttar Pradesh,Lalitpur,exact,24.700049999999997,78.58125
+Uttar Pradesh,Lucknow,162,Uttar Pradesh,Lucknow,exact,26.8312,80.88900000000001
+Uttar Pradesh,Mahoba,165,Uttar Pradesh,Mahoba,exact,25.33765,79.75285
+Uttar Pradesh,Mahrajganj,164,Uttar Pradesh,Maharajganj,fuzzy,26.4711,81.19065
+Uttar Pradesh,Mainpuri,166,Uttar Pradesh,Mainpuri,exact,27.20925,79.06264999999999
+Uttar Pradesh,Mathura,167,Uttar Pradesh,Mathura,exact,27.6005,77.63635
+Uttar Pradesh,Mau,168,Uttar Pradesh,Mau,exact,26.039,83.55315
+Uttar Pradesh,Meerut,169,Uttar Pradesh,Meerut,exact,29.0016,77.77325
+Uttar Pradesh,Mirzapur,170,Uttar Pradesh,Mirzapur,exact,24.9317,82.6309
+Uttar Pradesh,Moradabad,171,Uttar Pradesh,Moradabad,exact,28.879649999999998,78.80965
+Uttar Pradesh,Pilibhit,173,Uttar Pradesh,Pilibhit,exact,28.49475,80.0358
+Uttar Pradesh,Muzaffarnagar,172,Uttar Pradesh,Muzaffarnagar,exact,29.4496,77.69595000000001
+Uttar Pradesh,Pratapgarh,174,Uttar Pradesh,Pratapgarh,exact,25.87655,81.8797
+Uttar Pradesh,Prayagraj,120,Uttar Pradesh,Prayagraj,exact,25.27925,81.93485
+Uttar Pradesh,Rampur,176,Uttar Pradesh,Rampur,exact,28.79315,79.1431
+Uttar Pradesh,Rae Bareli,175,Uttar Pradesh,Raebareli,normalised,26.20865,81.14410000000001
+Uttar Pradesh,Saharanpur,177,Uttar Pradesh,Saharanpur,exact,29.985500000000002,77.53344999999999
+Uttar Pradesh,Sant Kabir Nagar,178,Uttar Pradesh,Sant Kabir Nagar,exact,26.75495,83.023
+Uttarakhand,Dehradun,49,Uttarakhand,Dehradun,exact,30.499850000000002,77.94085
+Uttar Pradesh,Shahjahanpur,180,Uttar Pradesh,Shahjahanpur,exact,27.913,79.8408
+Uttar Pradesh,Shrawasti,181,Uttar Pradesh,Shravasti,fuzzy,27.5083,82.0264
+Uttar Pradesh,Siddharthnagar,182,Uttar Pradesh,Siddharthnagar,exact,27.2511,82.86555
+Uttar Pradesh,Sitapur,183,Uttar Pradesh,Sitapur,exact,27.502850000000002,80.85749999999999
+Uttar Pradesh,Sonbhadra,184,Uttar Pradesh,Sonbhadra,exact,24.41545,83.03575000000001
+Uttar Pradesh,Sultanpur,185,Uttar Pradesh,Sultanpur,exact,26.26045,82.20439999999999
+Uttar Pradesh,Unnao,186,Uttar Pradesh,Unnao,exact,26.567500000000003,80.54695
+Uttar Pradesh,Varanasi,187,Uttar Pradesh,Varanasi,exact,25.37195,82.9274
+Uttarakhand,Almora,45,Uttarakhand,Almora,exact,29.7026,79.5575
+Uttarakhand,Chamoli,47,Uttarakhand,Chamoli,exact,30.49895,79.589
+Uttarakhand,Haridwar,50,Uttarakhand,Haridwar,exact,29.912599999999998,78.02295000000001
+Uttarakhand,Nainital,51,Uttarakhand,Nainital,exact,29.2952,79.41364999999999
+Uttarakhand,Pauri Garhwal,52,Uttarakhand,Pauri Garhwal,exact,29.847250000000003,78.717
+Uttarakhand,Pithoragarh,53,Uttarakhand,Pithoragarh,exact,30.1265,80.43285
+Uttarakhand,Tehri Garhwal,55,Uttarakhand,Tehri Garhwal,exact,30.46575,78.48570000000001
+Uttarakhand,Udham Singh Nagar,56,Uttarakhand,Udham Singh Nagar,exact,29.04775,79.39824999999999
+Uttarakhand,Uttarkashi,57,Uttarakhand,Uttarkashi,exact,30.9636,78.6134
+West Bengal,Bankura,305,West Bengal,Bankura,exact,23.13225,87.1866
+West Bengal,Birbhum,307,West Bengal,Birbhum,exact,24.061799999999998,87.55574999999999
+West Bengal,Cooch Behar,308,West Bengal,Cooch Behar,exact,26.2559,89.30615
+West Bengal,Dakshin Dinajpur,310,West Bengal,Dakshin Dinajpur,exact,25.3857,88.58735
+West Bengal,Darjeeling,309,West Bengal,Darjeeling,exact,26.8363,88.2499
+West Bengal,Hooghly,312,West Bengal,Hooghly,exact,22.90995,88.00595
+West Bengal,Howrah,313,West Bengal,Howrah,exact,22.49595,88.10419999999999
+West Bengal,Jalpaiguri,314,West Bengal,Jalpaiguri,exact,26.6261,88.75805
+West Bengal,Malda,316,West Bengal,Malda,exact,24.921799999999998,88.24745
+West Bengal,Murshidabad,319,West Bengal,Murshidabad,exact,24.29005,88.2809
+West Bengal,Nadia,320,West Bengal,Nadia,exact,23.484949999999998,88.46685
+West Bengal,North 24 Parganas,303,West Bengal,North 24 Parganas,exact,22.6929,88.71415
+West Bengal,Paschim Medinipur,318,West Bengal,Paschim Medinipur,exact,22.360100000000003,87.47315
+West Bengal,Purulia,321,West Bengal,Purulia,exact,23.2021,86.363
+West Bengal,Purba Bardhaman,306,West Bengal,Purba Bardhaman,exact,23.38845,87.9247
+West Bengal,Purba Medinipur,317,West Bengal,Purba Medinipur,exact,22.06485,87.8151
+West Bengal,South 24 Parganas,304,West Bengal,South 24 Parganas,exact,22.086199999999998,88.5678
+West Bengal,Uttar Dinajpur,311,West Bengal,Uttar Dinajpur,exact,25.872100000000003,88.16624999999999
+Chandigarh,Chandigarh,44,Chandigarh,Chandigarh,exact,30.73,76.777
+Chhattisgarh,Dakshin Bastar Dantewada,376,Chhattisgarh,Dantewada,alias,18.8657,81.44454999999999
+Chhattisgarh,Dhamtari,377,Chhattisgarh,Dhamtari,exact,20.53535,81.7953
+Chhattisgarh,Janjgir-Champa,379,Chhattisgarh,Janjgir-Champa,exact,21.986449999999998,82.57315
+Chhattisgarh,Jashpur,380,Chhattisgarh,Jashpur,exact,22.7703,83.88915
+Chhattisgarh,Kabeerdham,382,Chhattisgarh,Kabirdham,fuzzy,22.11485,81.19075000000001
+Chhattisgarh,Korba,383,Chhattisgarh,Korba,exact,22.520200000000003,82.62835
+Chhattisgarh,Korea,384,Chhattisgarh,Korea,exact,23.2383,82.39070000000001
+Chhattisgarh,Mahasamund,385,Chhattisgarh,Mahasamund,exact,21.19245,82.6334
+Chhattisgarh,Uttar Bastar Kanker,381,Chhattisgarh,Kanker,alias,20.0915,80.67725
+Himachal Pradesh,Bilaspur,15,Himachal Pradesh,Bilaspur,exact,31.4024,76.6599
+Himachal Pradesh,Chamba,16,Himachal Pradesh,Chamba,exact,32.69225,76.33709999999999
+Himachal Pradesh,Hamirpur,17,Himachal Pradesh,Hamirpur,exact,31.65435,76.5146
+Himachal Pradesh,Kangra,18,Himachal Pradesh,Kangra,exact,32.07675,76.33595
+Himachal Pradesh,Kinnaur,19,Himachal Pradesh,Kinnaur,exact,31.59305,78.3803
+Himachal Pradesh,Kullu,20,Himachal Pradesh,Kullu,exact,31.8778,77.40195
+Himachal Pradesh,Lahaul And Spiti,21,Himachal Pradesh,Lahaul and Spiti,normalised,32.501599999999996,77.53285
+Himachal Pradesh,Mandi,22,Himachal Pradesh,Mandi,exact,31.651600000000002,77.00489999999999
+Himachal Pradesh,Shimla,23,Himachal Pradesh,Shimla,exact,31.238999999999997,77.65299999999999
+Himachal Pradesh,Sirmaur,24,Himachal Pradesh,Sirmaur,exact,30.69905,77.4218
+Himachal Pradesh,Solan,25,Himachal Pradesh,Solan,exact,31.0569,76.92484999999999
+Himachal Pradesh,Una,26,Himachal Pradesh,Una,exact,31.5835,76.20795
+Karnataka,Bagalkote,524,Karnataka,Bagalkot,fuzzy,16.80845,75.71755
+Karnataka,Chamarajanagar,531,Karnataka,Chamarajanagar,exact,11.9544,77.09110000000001
+Karnataka,Davanagere,535,Karnataka,Davanagere,exact,14.255749999999999,75.9662
+Karnataka,Gadag,537,Karnataka,Gadag,exact,15.4153,75.65935
+Karnataka,Haveri,540,Karnataka,Haveri,exact,14.718,75.4177
+Karnataka,Koppal,543,Karnataka,Koppal,exact,15.574750000000002,76.29305
+Karnataka,Udupi,549,Karnataka,Udupi,exact,13.526800000000001,74.89425
+Madhya Pradesh,Barwani,393,Madhya Pradesh,Barwani,exact,21.7514,75.0301
+Madhya Pradesh,Dindori,404,Madhya Pradesh,Dindori,exact,22.9071,81.1098
+Madhya Pradesh,Harda,408,Madhya Pradesh,Harda,exact,22.24275,77.1452
+Madhya Pradesh,Katni,413,Madhya Pradesh,Katni,exact,23.71765,80.38275
+Madhya Pradesh,Neemuch,419,Madhya Pradesh,Neemuch,exact,24.6294,75.1583
+Madhya Pradesh,Sheopur,431,Madhya Pradesh,Sheopur,exact,25.75,77.0709
+Madhya Pradesh,Umaria,436,Madhya Pradesh,Umaria,exact,23.6431,80.94075000000001
+Puducherry,Karaikal,598,Puducherry,Karaikal,exact,10.915600000000001,79.7869
+Puducherry,Puducherry,600,Puducherry,Puducherry,exact,11.9341,79.8306
+The Dadra And Nagar Haveli And Daman And Diu,Dadra And Nagar Haveli,465,Dadra and Nagar Haveli and Daman and Diu,Dadra and Nagar Haveli,normalised,20.20515,73.07079999999999
+Tripura,Dhalai,269,Tripura,Dhalai,exact,23.82375,91.9618
+Tripura,North Tripura,270,Tripura,North Tripura,exact,24.092399999999998,92.1992
+Tripura,South Tripura,271,Tripura,South Tripura,exact,23.1711,91.56790000000001
+Tripura,West Tripura,272,Tripura,West Tripura,exact,23.91485,91.39185
+Uttarakhand,Bageshwar,46,Uttarakhand,Bageshwar,exact,30.0088,79.81460000000001
+Uttarakhand,Champawat,48,Uttarakhand,Champawat,exact,29.2353,80.05605
+Uttarakhand,Rudraprayag,54,Uttarakhand,Rudraprayag,exact,30.491500000000002,79.08664999999999
+Maharashtra,Gondia,476,Maharashtra,Gondia,exact,21.4576,80.20495
+Maharashtra,Hingoli,477,Maharashtra,Hingoli,exact,19.54255,77.00059999999999
+Maharashtra,Nandurbar,486,Maharashtra,Nandurbar,exact,21.51425,74.1745
+Maharashtra,Washim,499,Maharashtra,Washim,exact,20.3024,77.14765
+Rajasthan,Pratapgarh,629,Rajasthan,Pratapgarh,exact,24.023,74.59935
+Tamil Nadu,Krishnagiri,577,Tamil Nadu,Krishnagiri,exact,12.5153,78.07085000000001
+Andaman And Nicobar Islands,Nicobars,603,Andaman and Nicobar Islands,Nicobar,alias,8.00625,93.33269999999999
+Andaman And Nicobar Islands,North And Middle Andaman,632,Andaman and Nicobar Islands,North and Middle Andaman,normalised,12.869399999999999,93.4628
+Chhattisgarh,Raigarh,386,Chhattisgarh,Raigarh,exact,22.23595,83.3703
+Nagaland,Dimapur,244,Nagaland,Dimapur,exact,25.90415,93.73355000000001
+Andaman And Nicobar Islands,South Andamans,602,Andaman and Nicobar Islands,South Andaman,alias,11.414950000000001,92.66375
+Arunachal Pradesh,Kurung Kumey,233,Arunachal Pradesh,Kurung Kumey,exact,27.9869,93.13345
+Arunachal Pradesh,Lower Dibang Valley,235,Arunachal Pradesh,Lower Dibang Valley,exact,28.209600000000002,95.88685000000001
+Gujarat,Patan,455,Gujarat,Patan,exact,23.77365,71.75825
+Madhya Pradesh,Anuppur,390,Madhya Pradesh,Anuppur,exact,23.034750000000003,81.6618
+Gujarat,Anand,440,Gujarat,Anand,exact,22.473950000000002,72.78065000000001
+Gujarat,Navsari,453,Gujarat,Navsari,exact,20.8297,73.10964999999999
+Bihar,Arwal,611,Bihar,Arwal,exact,25.1813,84.6551
+Gujarat,Dahod,445,Gujarat,Dahod,exact,22.9193,74.1254
+Gujarat,Narmada,452,Gujarat,Narmada,exact,21.73925,73.64295
+Gujarat,Porbandar,456,Gujarat,Porbandar,exact,21.603,69.7598
+Jharkhand,Jamtara,333,Jharkhand,Jamtara,exact,23.98035,86.8794
+Jharkhand,Latehar,335,Jharkhand,Latehar,exact,23.68715,84.46625
+Jharkhand,Saraikela Kharsawan,341,Jharkhand,Seraikela-Kharsawan,fuzzy,22.8232,85.87905
+Jharkhand,Simdega,342,Jharkhand,Simdega,exact,22.59,84.54140000000001
+Madhya Pradesh,Ashoknagar,391,Madhya Pradesh,Ashoknagar,exact,24.61855,77.87485000000001
+Madhya Pradesh,Burhanpur,397,Madhya Pradesh,Burhanpur,exact,21.33485,76.37174999999999
+Mizoram,Mamit,266,Mizoram,Mamit,exact,23.7566,92.46754999999999
+Mizoram,Siaha,267,Mizoram,Saiha,fuzzy,22.28695,93.01135
+Assam,Chirang,612,Assam,Chirang,exact,26.6452,90.6497
+Arunachal Pradesh,Anjaw,628,Arunachal Pradesh,Anjaw,exact,28.1558,96.836
+Haryana,Nuh,604,Haryana,Nuh,exact,27.9936,77.09525
+Mizoram,Lawngtlai,264,Mizoram,Lawngtlai,exact,22.39135,92.82300000000001
+Mizoram,Serchhip,268,Mizoram,Serchhip,exact,23.30565,92.9316
+Assam,Baksa,616,Assam,Baksa,exact,26.62755,91.1988
+Assam,Kamrup Metro,618,Assam,Kamrup Metropolitan,alias,26.13515,91.8682
+Assam,Udalguri,617,Assam,Udalguri,exact,26.705350000000003,92.0535
+Chhattisgarh,Narayanpur,637,Chhattisgarh,Narayanpur,exact,19.584,81.08995
+Maharashtra,Palghar,665,Maharashtra,Palghar,exact,19.75745,73.07855
+Tripura,Khowai,652,Tripura,Khowai,exact,23.9563,91.62865
+Chhattisgarh,Bijapur,636,Chhattisgarh,Bijapur,exact,18.76895,80.73745
+Punjab,Pathankot,662,Punjab,Pathankot,exact,32.30215,75.62885
+Gujarat,Tapi,641,Gujarat,Tapi,exact,21.189,73.76485
+Punjab,S.A.S Nagar,608,Punjab,Sahibzada Ajit Singh Nagar,alias,30.6489,76.7303
+Punjab,Tarn Taran,609,Punjab,Tarn Taran,exact,31.321399999999997,74.89495
+Tamil Nadu,Chennai,568,Tamil Nadu,Chennai,exact,13.00085,80.21260000000001
+Jammu And Kashmir,Bandipora,623,Jammu and Kashmir,Bandipora,exact,34.281949999999995,74.46295
+Jammu And Kashmir,Ganderbal,626,Jammu and Kashmir,Ganderbal,exact,34.2882,75.07034999999999
+Jammu And Kashmir,Kishtwar,620,Jammu and Kashmir,Kishtwar,exact,33.61595,76.08500000000001
+Jammu And Kashmir,Kulgam,622,Jammu and Kashmir,Kulgam,exact,33.62505,74.84455
+Jammu And Kashmir,Ramban,621,Jammu and Kashmir,Ramban,exact,33.3317,75.1953
+Jammu And Kashmir,Reasi,627,Jammu and Kashmir,Reasi,exact,33.20605,74.8055
+Jammu And Kashmir,Samba,624,Jammu and Kashmir,Samba,exact,32.57585,75.10955
+Jammu And Kashmir,Shopian,625,Jammu and Kashmir,Shopian,exact,33.7216,74.80789999999999
+Karnataka,Bengaluru South,631,Karnataka,Ramanagara,alias,12.72805,77.27455
+Karnataka,Chikkaballapura,630,Karnataka,Chikkaballapur,fuzzy,13.0991,77.38884999999999
+Punjab,Barnala,605,Punjab,Barnala,exact,30.371699999999997,75.4924
+Haryana,Palwal,619,Haryana,Palwal,exact,28.05985,77.3355
+Jharkhand,Khunti,606,Jharkhand,Khunti,exact,22.92935,85.29685
+Jharkhand,Ramgarh,607,Jharkhand,Ramgarh,exact,23.6934,85.54495
+Madhya Pradesh,Alirajpur,639,Madhya Pradesh,Alirajpur,exact,22.28595,74.38855
+Madhya Pradesh,Singrauli,638,Madhya Pradesh,Singrauli,exact,24.24315,82.34525
+Nagaland,Peren,613,Nagaland,Peren,exact,25.450049999999997,93.63355
+Nagaland,Kiphire,614,Nagaland,Kiphire,exact,25.81225,94.80975000000001
+Nagaland,Longleng,615,Nagaland,Longleng,exact,26.58395,94.79294999999999
+Tamil Nadu,Ariyalur,610,Tamil Nadu,Ariyalur,exact,11.15285,79.22534999999999
+Tamil Nadu,Tiruppur,634,Tamil Nadu,Tiruppur,exact,10.791450000000001,77.4667
+Uttar Pradesh,Kasganj,633,Uttar Pradesh,Kasganj,exact,27.7886,78.8429
+Karnataka,Yadgir,635,Karnataka,Yadgir,exact,16.573900000000002,76.8852
+Uttar Pradesh,Amethi,640,Uttar Pradesh,Amethi,exact,26.346400000000003,81.70724999999999
+Chhattisgarh,Balod,646,Chhattisgarh,Balod,exact,20.72775,81.16035
+Chhattisgarh,Balodabazar-Bhatapara,644,Chhattisgarh,Baloda Bazar,alias,21.5731,82.18035
+Chhattisgarh,Balrampur-Ramanujganj,649,Chhattisgarh,Balrampur,alias,23.62875,83.3834
+Chhattisgarh,Bemetara,650,Chhattisgarh,Bemetara,exact,21.678350000000002,81.53795
+Chhattisgarh,Gariyaband,645,Chhattisgarh,Gariaband,fuzzy,20.4296,82.29835
+Chhattisgarh,Kondagaon,643,Chhattisgarh,Kondagaon,exact,19.70865,81.6791
+Chhattisgarh,Mungeli,647,Chhattisgarh,Mungeli,exact,22.2446,81.753
+Chhattisgarh,Sukma,642,Chhattisgarh,Sukma,exact,18.27825,81.4396
+Chhattisgarh,Surajpur,648,Chhattisgarh,Surajpur,exact,23.3572,82.9323
+Punjab,Fazilka,651,Punjab,Fazilka,exact,30.3198,74.17135
+Tripura,Gomati,654,Tripura,Gomati,exact,23.42775,91.6098
+Tripura,Sepahijala,653,Tripura,Sepahijala,exact,23.6659,91.31425
+Tripura,Unakoti,655,Tripura,Unakoti,exact,24.19105,92.05615
+Uttar Pradesh,Hapur,661,Uttar Pradesh,Hapur,exact,28.7167,77.8783
+Uttar Pradesh,Sambhal,659,Uttar Pradesh,Sambhal,exact,28.4272,78.60895
+Uttar Pradesh,Shamli,660,Uttar Pradesh,Shamli,exact,29.481099999999998,77.29310000000001
+Arunachal Pradesh,Longding,666,Arunachal Pradesh,Longding,exact,26.87945,95.34325
+Madhya Pradesh,Agar-Malwa,667,Madhya Pradesh,Agar Malwa,normalised,23.93525,76.0476
+Meghalaya,North Garo Hills,656,Meghalaya,North Garo Hills,exact,25.86065,90.68395000000001
+Meghalaya,South West Garo Hills,663,Meghalaya,South West Garo Hills,exact,25.44395,89.9922
+Meghalaya,South West Khasi Hills,658,Meghalaya,South West Khasi Hills,exact,25.33065,91.2096
+Meghalaya,West Jaintia Hills,275,Meghalaya,West Jaintia Hills,exact,25.44255,92.32245
+The Dadra And Nagar Haveli And Daman And Diu,Daman,463,Dadra and Nagar Haveli and Daman and Diu,Daman,exact,20.4181,72.86105
+The Dadra And Nagar Haveli And Daman And Diu,Diu,464,Dadra and Nagar Haveli and Daman and Diu,Diu,exact,20.7335,71.0142
+Arunachal Pradesh,Namsai,678,Arunachal Pradesh,Namsai,exact,27.71375,96.03475
+Gujarat,Arvalli,672,Gujarat,Aravalli,fuzzy,23.48435,73.31360000000001
+Gujarat,Botad,676,Gujarat,Botad,exact,22.04675,71.71605
+Gujarat,Chhotaudepur,668,Gujarat,Chhota Udaipur,fuzzy,22.222450000000002,73.88365
+Gujarat,Devbhumi Dwarka,674,Gujarat,Devbhoomi Dwarka,fuzzy,22.236,68.9659
+Gujarat,Gir Somnath,675,Gujarat,Gir Somnath,exact,20.929949999999998,70.73145
+Gujarat,Mahisagar,669,Gujarat,Mahisagar,exact,23.191200000000002,73.63085
+Gujarat,Morbi,673,Gujarat,Morbi,exact,22.8007,70.89824999999999
+Haryana,Charkhi Dadri,701,Haryana,Charkhi Dadri,exact,28.60005,76.1408
+West Bengal,Alipurduar,664,West Bengal,Alipurduar,exact,26.6288,89.46375
+Arunachal Pradesh,Kra Daadi,677,Arunachal Pradesh,Kra Daadi,exact,27.961199999999998,93.70240000000001
+Arunachal Pradesh,Siang,679,Arunachal Pradesh,Siang,exact,28.476,94.8447
+Maharashtra,Mumbai Suburban,483,Maharashtra,Mumbai Suburban,exact,19.131,72.87745000000001
+Telangana,Bhadradri Kothagudem,690,Telangana,Bhadradri Kothagudem,exact,17.71575,80.76235
+Telangana,Hanumakonda,686,Telangana,Hanumakonda,exact,18.0327,79.54145
+Telangana,Jagitial,681,Telangana,Jagtial,fuzzy,18.82135,78.90835000000001
+Telangana,Jangoan,689,Telangana,Jangaon,fuzzy,17.7467,79.20375
+Telangana,Jayashankar Bhupalapally,687,Telangana,Jayashankar Bhupalpally,fuzzy,18.35985,79.93115
+Telangana,Kamareddy,685,Telangana,Kamareddy,exact,18.31655,78.04415
+Telangana,Jogulamba Gadwal,695,Telangana,Jogulamba Gadwal,exact,16.09985,77.87
+Telangana,Kumuram Bheem Asifabad,699,Telangana,Komaram Bheem Asifabad,fuzzy,19.361449999999998,79.29465
+Telangana,Mahabubabad,688,Telangana,Mahabubabad,exact,17.713900000000002,79.9179
+Telangana,Mancherial,684,Telangana,Mancherial,exact,18.98055,79.41980000000001
+Telangana,Medchal Malkajgiri,700,Telangana,Medchal-Malkajgiri,normalised,17.534950000000002,78.55404999999999
+Telangana,Nagarkurnool,694,Telangana,Nagarkurnool,exact,16.41575,78.66755
+Telangana,Nirmal,680,Telangana,Nirmal,exact,19.0915,78.3565
+Telangana,Peddapalli,682,Telangana,Peddapalli,exact,18.6207,79.4724
+Telangana,Rajanna Sircilla,683,Telangana,Rajanna Sircilla,exact,18.45265,78.77375
+Telangana,Sangareddy,691,Telangana,Sangareddy,exact,17.8684,77.9469
+Telangana,Siddipet,692,Telangana,Siddipet,exact,18.005850000000002,78.89815
+Telangana,Suryapet,696,Telangana,Suryapet,exact,17.08035,79.7168
+Telangana,Vikarabad,698,Telangana,Vikarabad,exact,17.27015,77.7175
+Telangana,Wanaparthy,693,Telangana,Wanaparthy,exact,16.28495,77.9853
+Telangana,Yadadri Bhuvanagiri,697,Telangana,Yadadri Bhuvanagiri,exact,17.4282,79.07034999999999
+West Bengal,Jhargram,703,West Bengal,Jhargram,exact,22.332349999999998,86.90815
+West Bengal,Kalimpong,702,West Bengal,Kalimpong,exact,27.028399999999998,88.6361
+West Bengal,Paschim Bardhaman,704,West Bengal,Paschim Bardhaman,exact,23.646,87.16695
+Arunachal Pradesh,Kamle,718,Arunachal Pradesh,Kamle,exact,27.73185,94.10885
+Arunachal Pradesh,Lower Siang,719,Arunachal Pradesh,Lower Siang,exact,27.80415,94.674
+Telangana,Mulugu,720,Telangana,Mulugu,exact,18.31455,80.30255
+Telangana,Narayanpet,721,Telangana,Narayanpet,exact,16.70055,77.5175
+Arunachal Pradesh,Leparada,724,Arunachal Pradesh,Lepa Rada,normalised,27.9173,94.7158
+Arunachal Pradesh,Pakke Kessang,723,Arunachal Pradesh,Pakke-Kessang,normalised,27.158050000000003,92.9911
+Arunachal Pradesh,Shi Yomi,725,Arunachal Pradesh,Shi-Yomi,normalised,28.68175,94.23435
+Assam,Biswanath,705,Assam,Biswanath,exact,26.79415,93.4168
+Assam,Charaideo,708,Assam,Charaideo,exact,27.0698,95.05315
+Assam,Hojai,709,Assam,Hojai,exact,25.962899999999998,92.9743
+Assam,Majuli,706,Assam,Majuli,exact,27.0243,94.27475
+Assam,South Salmara Mancachar,707,Assam,South Salmara-Mankachar,fuzzy,25.7605,90.0067
+Assam,West Karbi Anglong,710,Assam,West Karbi Anglong,exact,25.85335,92.6104
+Chhattisgarh,Gaurela-Pendra-Marwahi,734,Chhattisgarh,Gaurela-Pendra-Marwahi,exact,22.83125,81.98385
+Madhya Pradesh,Niwari,722,Madhya Pradesh,Niwari,exact,25.31235,78.71215
+Tamil Nadu,Chengalpattu,730,Tamil Nadu,Chengalpattu,exact,12.636299999999999,79.94855
+Tamil Nadu,Kallakurichi,729,Tamil Nadu,Kallakurichi,exact,11.7939,79.04495
+Tamil Nadu,Ranipet,731,Tamil Nadu,Ranipet,exact,12.918600000000001,79.48535
+Tamil Nadu,Tenkasi,733,Tamil Nadu,Tenkasi,exact,9.09315,77.50335000000001
+Tamil Nadu,Tirupathur,732,Tamil Nadu,Tirupathur,exact,12.58585,78.63135
+Mizoram,Hnahthial,726,Mizoram,Hnahthial,exact,22.9666,93.00880000000001
+Mizoram,Khawzawl,728,Mizoram,Khawzawl,exact,23.48805,93.1426
+Mizoram,Saitual,727,Mizoram,Saitual,exact,23.81185,93.02815
+Tamil Nadu,Mayiladuthurai,735,Tamil Nadu,Mayiladuthurai,exact,11.189,79.6837
+Andhra Pradesh,Annamayya,753,Andhra Pradesh,Annamayya,exact,13.7884,78.5572
+Nagaland,Noklak,736,Nagaland,Noklak,exact,26.1119,95.02805000000001
+Punjab,Malerkotla,737,Punjab,Malerkotla,exact,30.5369,75.87035
+Sikkim,Pakyong,741,Sikkim,Pakyong,exact,27.229,88.69985
+Andhra Pradesh,Alluri Sitharama Raju,745,Andhra Pradesh,Alluri Sitharama Raju,exact,18.0592,82.56375
+Andhra Pradesh,Anakapalli,744,Andhra Pradesh,Anakapalli,exact,17.67155,82.74635
+Andhra Pradesh,Bapatla,750,Andhra Pradesh,Bapatla,exact,15.934149999999999,80.4525
+Andhra Pradesh,Dr. B.R. Ambedkar Konaseema,747,Andhra Pradesh,Dr. B.R. Ambedkar Konaseema,exact,16.6289,82.03275
+Andhra Pradesh,Eluru,748,Andhra Pradesh,Eluru,exact,17.01435,81.18305000000001
+Andhra Pradesh,Kakinada,746,Andhra Pradesh,Kakinada,exact,17.1205,82.25325000000001
+Andhra Pradesh,Nandyal,755,Andhra Pradesh,Nandyal,exact,15.52495,78.2918
+Andhra Pradesh,Ntr,749,Andhra Pradesh,NTR,normalised,16.817050000000002,80.4275
+Andhra Pradesh,Palnadu,751,Andhra Pradesh,Palnadu,exact,16.32325,79.8182
+Andhra Pradesh,Parvathipuram Manyam,743,Andhra Pradesh,Parvathipuram Manyam,exact,18.75145,83.4618
+Andhra Pradesh,Sri Sathya Sai,754,Andhra Pradesh,Sri Sathya Sai,exact,14.16815,77.67765
+Andhra Pradesh,Tirupati,752,Andhra Pradesh,Tirupati,exact,13.889299999999999,79.6242
+Chhattisgarh,Khairagarh-Chhuikhadan-Gandai,759,Chhattisgarh,Khairagarh-Chhuikhadan-Gandai,exact,21.5288,80.9332
+Chhattisgarh,Manendragarh-Chirmiri-Bharatpur(M C B),760,Chhattisgarh,Manendragarh-Chirmiri-Bharatpur,normalised,23.4317,82.09219999999999
+Chhattisgarh,Mohla-Manpur-Ambagarh Chouki,761,Chhattisgarh,Mohla-Manpur-Ambagarh Chowki,fuzzy,20.4946,80.6976
+Chhattisgarh,Sakti,762,Chhattisgarh,Sakti,exact,21.924300000000002,83.03105
+Chhattisgarh,Sarangarh-Bilaigarh,763,Chhattisgarh,Sarangarh-Bilaigarh,exact,21.54285,83.05109999999999
+Karnataka,Vijayanagara,738,Karnataka,Vijayanagara,exact,14.9434,76.20305
+Nagaland,Chumoukedima,758,Nagaland,Chumoukedima,exact,25.80865,93.77335
+Nagaland,Niuland,764,Nagaland,Niuland,exact,25.850749999999998,93.9091
+Nagaland,Shamator,765,Nagaland,Shamator,exact,26.09135,94.86535
+Nagaland,Tseminyu,757,Nagaland,Tseminyu,exact,25.941200000000002,94.1329
+Sikkim,Soreng,742,Sikkim,Soreng,exact,27.189999999999998,88.1712

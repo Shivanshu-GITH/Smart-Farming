@@ -1,0 +1,12 @@
+A,B,mean_diff_NDCG@5 (B-A),B_better_units,A_better_units,wilcoxon_p
+Expert rules — deployed (annual Tmax),Expert rules — seasonal Tmax,0.02396832932971469,223,115,7.75131027742212e-10
+Expert rules — deployed (annual Tmax),Expert rules — seasonal Tmean,0.020626720196500768,204,137,0.0002123909306466661
+Expert rules — seasonal Tmean,Expert rules — learned weights,-0.005567139964419414,21,40,0.0001649791496183622
+Expert rules — seasonal Tmean,Range envelopes + prior,0.23210463973602777,456,109,3.873601043776849e-60
+Popularity prior,Range envelopes + prior,0.04226440173888845,242,111,7.459960581805606e-17
+Range envelopes + prior,Calibrated profiles + prior (proposed),-0.025730300624339016,240,292,0.002340573205401526
+Expert rules — seasonal Tmean,Calibrated profiles + prior (proposed),0.20637433911168873,455,109,1.582779061955691e-55
+Popularity prior,Calibrated profiles + prior (proposed),0.016534101114549442,313,226,0.0016557253609783126
+Calibrated profiles + prior (proposed),Gradient boosting (same inputs),0.06696849768641787,372,166,2.875105412641473e-24
+Calibrated profiles + prior (proposed),Gradient boosting (rich features),0.07664299892136525,373,170,3.923918642434194e-28
+Gradient boosting (rich features),Hybrid: GBM + rule components,0.008904536606983827,252,216,0.14400112103007545
