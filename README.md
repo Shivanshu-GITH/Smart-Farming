@@ -22,7 +22,15 @@ packages/
   crop-db/        Curated crop knowledge base (spacing, layers, fertilizer, suitability)
 infra/            docker-compose (Postgres+PostGIS, Redis), deploy configs
 docs/             Architecture & API notes
+research/         Paper code, data, results and figures (see below)
 ```
+
+## Research
+The crop-recommendation study *Calibrated Expert Knowledge and Data-Driven Learning for
+Reliable Crop Recommendation: A District-Level Evaluation Across India* (ACET 2027) is fully
+reproducible from [`research/`](research/README.md): scripts, processed data, every result
+table and figure, and the exported model the app runs
+(`packages/crop-db/calibrated_model.json`).
 
 ## Quick start (backend)
 ```bash

@@ -1,10 +1,12 @@
-# SmartFarm research — Paper 1
+# SmartFarm research
 
-**How well do crop recommenders match what actually grows in Indian districts?**
-An evaluation of an expert-rule recommender against national crop statistics,
-and a data-calibrated, still-interpretable alternative.
+**Calibrated Expert Knowledge and Data-Driven Learning for Reliable Crop
+Recommendation: A District-Level Evaluation Across India** (ACET 2027)
 
-Everything here is reproducible from public data: run the scripts in order.
+This folder holds everything behind the paper: the scripts, the processed data,
+every result table and figure, and the exported model that the SmartFarm app
+runs. All inputs are public, so the whole study can be re-run from scratch by
+running the scripts in order.
 
 ## Research questions
 
@@ -17,11 +19,29 @@ Everything here is reproducible from public data: run the scripts in order.
   validation, and how much does a random split inflate results?
 - **RQ4** How much do soil data and the regional soil fallback contribute?
 
+## Where each result in the paper comes from
+
+| In the paper | File(s) | Made by |
+|---|---|---|
+| Table I (leave-one-state-out results) | `results/models_{annual,season}_{A,B}.csv` | `s06_evaluate.py` |
+| Table II (paired comparisons) | `results/significance_{annual,season}_{A,B}.csv` | `s06_evaluate.py` |
+| Table III (known-region scenario) | `results/models_known_region_*.csv`, `results/per_crop_known_region_summary.csv` | `s06_evaluate.py`, `s06b_known_region_crops.py` |
+| Table IV (soil-source ablation) | `results/soil_ablation.csv` | `s06_evaluate.py --soil-ablation` |
+| Fig. 1 (study area) | `figures/fig1_study_area.{png,pdf}` | `s08_figures.py` |
+| Fig. 2 (wheat temperature range) | `figures/fig4_wheat_envelope.{png,pdf}` | `s08_figures.py` |
+| Fig. 3 (per-crop recall@5) | `figures/fig3_per_crop_recall.{png,pdf}` | `s08_figures.py` |
+| Fig. 4 (per-district change in NDCG@5) | `figures/fig5_spatial_gain.{png,pdf}` | `s08_figures.py` |
+| Deployed model | `../packages/crop-db/calibrated_model.json` | `s09_export_model.py` |
+
+`figures/fig2_model_comparison` and `figures/fig6_cv_protocol`, the sensitivity
+tables (`results/sensitivity_*.csv`) and the state-level bootstrap
+(`results/state_bootstrap.csv`) are supporting checks that did not fit in the
+six-page paper.
+
 ## Pipeline
 
-Run from `research/scripts/` with a Python that has pandas, numpy, scipy,
-scikit-learn and matplotlib (the SmartFarm API package is imported directly, so
-the *production* scorer is what gets evaluated).
+Run from `research/scripts/`. The SmartFarm API package is imported directly, so
+the *production* scorer is what gets evaluated, not a re-implementation.
 
 | Step | Script | Output | Notes |
 |---|---|---|---|
@@ -32,42 +52,23 @@ the *production* scorer is what gets evaluated).
 | 5 | `s05_labels.py` | `data/processed/labels_{annual,season}.csv` | ground truth |
 | 6 | `s06_evaluate.py` | `results/*.csv`, `results/{envelopes,profiles}_*.json` | all models, LOSO CV (`--soil-ablation` re-runs RQ4 only) |
 | 6b | `s06b_known_region_crops.py` | `results/per_crop_known_region_*.csv` | per-crop recall, known-region scenario |
+| 6c | `s06c_nested.py` | `results/nested_selection*.csv` | optional: model choice inside each fold |
+| 6d | `s06d_state_bootstrap.py` | `results/state_bootstrap.csv` | optional: whole-state bootstrap |
 | 7 | `s07_sensitivity.py` | `results/sensitivity_*.csv` | robustness |
 | 8 | `s08_figures.py` | `figures/*.png|pdf` | paper figures |
 | 9 | `s09_export_model.py` | `packages/crop-db/calibrated_model.json` | the model the app runs |
 
-Use the research environment: `python -m venv .venv` then
-`.venv/Scripts/pip install -r requirements.txt` (pins match the reported runs).
+The processed data (steps 2–5) are committed, so steps 6, 6b, 6c, 8 and 9 (every
+table and figure in the paper, and the model) can be re-run without downloading
+anything; 6d and 7 re-derive labels and need step 1 first. Raw downloads and API caches (`data/raw/`, `data/cache/`)
+are git-ignored and re-fetched by steps 1–4.
 
-## Paper 2 — plant counts and layouts on real smallholder fields
+Set up the environment from the repository root:
 
-| Step | Script | Output |
-|---|---|---|
-| 1 | `p2_01_fields.py` | `data/processed/fields.parquet` (10,013 fields, shape descriptors) |
-| 2 | `p2_02_counts.py` | `results/paper2/counts*.{parquet,csv}`, engine-fidelity check |
-| 3 | `p2_03_orientation.py` | `results/paper2/orientation*.{parquet,csv}` |
-| 4 | `p2_04_multilayer.py` | `results/paper2/multilayer*.{parquet,csv}` (before/after the fix) |
-| 5 | `p2_05_figures.py` | `figures/paper2/*` |
-| 6 | `p2_06_setback.py` | `results/paper2/setback_sensitivity*.csv` |
-| 7 | `p2_07_smooth_boundaries.py` | `results/paper2/smooth_boundaries*.csv` (pixel-staircase robustness) |
+    python -m venv .venv
+    .venv/Scripts/pip install -r research/requirements.txt   # pins match the reported runs
 
-## The papers
-
-`papers/paper1/` and `papers/paper2/` hold the IEEE-format manuscripts
-(`main.tex`, `refs.bib`, `figures/`, `tables/`). Every table is generated from
-`results/` by `papers/make_tables.py`; figures come from `s08_figures.py` and
-`p2_05_figures.py`. Build with any LaTeX (the preamble uses `fontspec` for
-XeTeX/Tectonic; with pdfLaTeX delete the three font lines):
-
-    .venv/Scripts/python papers/make_tables.py
-    cd papers/paper1 && tectonic main.tex
-
-Field boundaries: Wang, Waldner & Lobell (2022), *10,000 Crop Field Boundaries
-across India*, Zenodo, doi:10.5281/zenodo.7315090 (CC-BY-4.0), via Fields of
-The World (`data/raw/ftw_india/`). The layout engine is evaluated with
-`geometry_aware=False` (the original behaviour); the deployed fix is the default.
-
-## Data sources (cite all of these)
+## Data sources
 
 - **Crop statistics (ground truth):** Directorate of Economics & Statistics (DES),
   Ministry of Agriculture & Farmers Welfare, Govt. of India — district-wise,
@@ -76,12 +77,11 @@ The World (`data/raw/ftw_india/`). The layout engine is evaluated with
   Commons Attribution License.
 - **Climate:** NASA Prediction Of Worldwide Energy Resources (POWER) project,
   daily API, AG community, parameters T2M_MAX, T2M, PRECTOTCORR, 2011–2020.
-  Cite per the POWER acknowledgement guidelines.
 - **Soil:** ISRIC SoilGrids v2.0 (Poggio et al., 2021, *SOIL* 7, 217–240), CC-BY 4.0.
 - **District geometry:** OpenStreetMap contributors (ODbL), via the bundled
   district bounding boxes in `packages/india-geo/`.
 
-## Key methodological decisions (report these in Methods)
+## Key methodological decisions
 
 - Window 2013–14 to 2022–23 (modern district boundaries).
 - 17 of the 24 database crops are evaluated — those APY reports systematically.
@@ -92,15 +92,10 @@ The World (`data/raw/ftw_india/`). The layout engine is evaluated with
   the 17 crops. Label B = grown and yield ≥ that crop's national median district
   yield. Thresholds are varied in `s07_sensitivity.py`.
 - District centroid = centre of the district bounding box (a coarse proxy for
-  district-wide soil/climate; stated limitation).
+  district-wide soil/climate; a stated limitation).
 - Leave-one-state-out CV for every learned model; rule models are not trained.
 - Design choices for the proposed model were made on the annual/label-A
   setting; the other three settings serve as confirmation.
-
-## Integrity notes
-
-- All reported numbers must come from running these scripts. Do not edit results.
-- Report the negative findings too (e.g. where the proposed model trails
-  gradient boosting).
-- If you use AI assistance in writing or analysis, disclose it according to the
-  target venue's policy (IEEE, Elsevier and Springer all have one).
+- Every reported number comes from these scripts; results are not edited by hand.
+  Negative findings (e.g. where the proposed model trails gradient boosting) are
+  reported too.

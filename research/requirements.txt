@@ -1,6 +1,6 @@
 # Research environment. The API's own requirements are included so the study
-# imports and evaluates the production code (scorer, soil fallback, layout
-# engine) rather than a re-implementation.
+# imports and evaluates the production code (scorer, soil fallback)
+# rather than a re-implementation.
 -r ../apps/api/requirements.txt
 
 pandas==2.3.3
@@ -8,4 +8,3 @@ numpy==2.3.5
 scipy==1.16.3
 scikit-learn==1.7.2
 matplotlib==3.10.6
-pyarrow==21.0.0
